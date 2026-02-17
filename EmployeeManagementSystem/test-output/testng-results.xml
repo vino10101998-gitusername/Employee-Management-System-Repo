@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="0" failed="0" skipped="9">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-17T21:05:25 IST" name="Suite" finished-at="2026-02-17T21:05:37 IST" duration-ms="11932">
+    <groups>
+      <group name="high">
+        <method signature="ApplyLeave.applyLeave(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" name="applyLeave" class="com.emp.ems.integration.ApplyLeave"/>
+        <method signature="AdminAndEmployeeProject.createProjectInAdminAndVerifyInEmployee(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" name="createProjectInAdminAndVerifyInEmployee" class="com.emp.ems.system.AdminAndEmployeeProject"/>
+        <method signature="AdminAndEmployeeLeave.applyLeaveAndApprove(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.system.AdminAndEmployeeLeave@3a52dba3]" name="applyLeaveAndApprove" class="com.emp.ems.system.AdminAndEmployeeLeave"/>
+        <method signature="Project.checkDueDateAndSubmit(java.lang.String)[pri:0, instance:com.emp.ems.system.Project@2a5c8d3f]" name="checkDueDateAndSubmit" class="com.emp.ems.system.Project"/>
+        <method signature="Project.submitDueProject(java.lang.String)[pri:0, instance:com.emp.ems.system.Project@2a5c8d3f]" name="submitDueProject" class="com.emp.ems.system.Project"/>
+      </group> <!-- high -->
+      <group name="low">
+        <method signature="ApplyLeave.applyLeaveandVerifyEndDate()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" name="applyLeaveandVerifyEndDate" class="com.emp.ems.integration.ApplyLeave"/>
+        <method signature="ApplyLeave.applyLeaveandVerifyStartDate()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" name="applyLeaveandVerifyStartDate" class="com.emp.ems.integration.ApplyLeave"/>
+      </group> <!-- low -->
+      <group name="medium">
+        <method signature="UpdateProfile.updateAddress()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" name="updateAddress" class="com.emp.ems.integration.UpdateProfile"/>
+        <method signature="UpdateProfile.updateContact()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" name="updateContact" class="com.emp.ems.integration.UpdateProfile"/>
+      </group> <!-- medium -->
+    </groups>
+    <test started-at="2026-02-17T21:05:25 IST" name="Test-1" finished-at="2026-02-17T21:05:37 IST" duration-ms="11932">
+      <class name="com.emp.ems.system.AdminAndEmployeeProject">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:25 IST" name="configBC" finished-at="1970-01-01T05:30:00 IST" duration-ms="-1771342525702" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:32 IST" name="configBM" finished-at="2026-02-17T21:05:32 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createProjectInAdminAndVerifyInEmployee(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:32 IST" name="createProjectInAdminAndVerifyInEmployee" data-provider="projectDetails" finished-at="2026-02-17T21:05:33 IST" duration-ms="6" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Automation_]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[05-12-2026]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectInAdminAndVerifyInEmployee -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:33 IST" name="configAM" finished-at="2026-02-17T21:05:33 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:33 IST" name="configBM" finished-at="2026-02-17T21:05:33 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createProjectInAdminAndVerifyInEmployee(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:33 IST" name="createProjectInAdminAndVerifyInEmployee" data-provider="projectDetails" finished-at="2026-02-17T21:05:33 IST" duration-ms="0" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[EMS project_]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[02-11-2025]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectInAdminAndVerifyInEmployee -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:34 IST" name="configAM" finished-at="2026-02-17T21:05:34 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.emp.ems.system.AdminAndEmployeeProject@6025e1b6]" started-at="2026-02-17T21:05:34 IST" name="configAC" finished-at="2026-02-17T21:05:34 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.emp.ems.system.AdminAndEmployeeProject -->
+      <class name="com.emp.ems.integration.ApplyLeave">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:35 IST" name="configBC" finished-at="1970-01-01T05:30:00 IST" duration-ms="-1771342535126" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:36 IST" name="configBM" finished-at="2026-02-17T21:05:36 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="applyLeave(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:36 IST" name="applyLeave" data-provider="leaveDetails" finished-at="2026-02-17T21:05:36 IST" duration-ms="0" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Medical leave new_]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[08-02-2026]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[11-02-2026]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeave -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configAM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configBM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="applyLeave(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="applyLeave" data-provider="leaveDetails" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Marriage_]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12-02-2025]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[15-02-2025]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeave -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configAM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configBM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="applyLeave(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="applyLeave" data-provider="leaveDetails" finished-at="2026-02-17T21:05:37 IST" duration-ms="1" status="SKIP">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Planned Holiday_]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[27-02-2026]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[15-03-2026]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeave -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configAM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configBM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="applyLeaveandVerifyEndDate()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="applyLeaveandVerifyEndDate" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeaveandVerifyEndDate -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configAM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configBM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="applyLeaveandVerifyStartDate()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="applyLeaveandVerifyStartDate" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeaveandVerifyStartDate -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configAM" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.emp.ems.integration.ApplyLeave@815b41f]" started-at="2026-02-17T21:05:37 IST" name="configAC" finished-at="2026-02-17T21:05:37 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.emp.ems.integration.ApplyLeave -->
+      <class name="com.emp.ems.integration.UpdateProfile">
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:34 IST" name="configBC" finished-at="1970-01-01T05:30:00 IST" duration-ms="-1771342534949" status="FAIL">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:34 IST" name="configBM" finished-at="2026-02-17T21:05:34 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="updateAddress()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:34 IST" name="updateAddress" finished-at="2026-02-17T21:05:34 IST" duration-ms="0" status="SKIP">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateAddress -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:35 IST" name="configAM" finished-at="2026-02-17T21:05:35 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:35 IST" name="configBM" finished-at="2026-02-17T21:05:35 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="updateContact()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:35 IST" name="updateContact" finished-at="2026-02-17T21:05:35 IST" duration-ms="2" status="SKIP">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Parameter 'BROWSER' is required by BeforeClass on method configBC but has not been marked @Optional or defined
+in C:\Users\ELCOT\VinoProject\EmployeeManagementSystem\distributedParallel.xml
+at org.testng.internal.Parameters.createParams(Parameters.java:267)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:355)
+at org.testng.internal.Parameters.createParameters(Parameters.java:684)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:166)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:306)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:481)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:58)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContact -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:35 IST" name="configAM" finished-at="2026-02-17T21:05:35 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:com.emp.ems.integration.UpdateProfile@3b69e7d1]" started-at="2026-02-17T21:05:35 IST" name="configAC" finished-at="2026-02-17T21:05:35 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- com.emp.ems.integration.UpdateProfile -->
+    </test> <!-- Test-1 -->
+  </suite> <!-- Suite -->
+</testng-results>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<groups>
+	<run>
+		<include name="high"></include>
+	</run>
+</groups>
+<listeners>
+		<listener class-name="com.emp.ems.listenerutility.ListenerImplementationClass"></listener>
+	</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.emp.ems.functional.ValidateMyProfilePageElement"/>
+      <class name="com.emp.ems.system.AdminAndEmployeeLeave"/>
+      <class name="com.emp.ems.system.UpdateProfile"/>
+      <class name="com.emp.ems.system.Project"/>
+      <class name="com.emp.ems.functional.ValidateUpdateEmployeeInfoElements"/>
+      <class name="com.emp.ems.integration.UpdateProfile"/>
+      <class name="com.emp.ems.functional.VerifyEmployeeHomePageElements"/>
+      <class name="com.emp.ems.integration.ApplyLeave"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

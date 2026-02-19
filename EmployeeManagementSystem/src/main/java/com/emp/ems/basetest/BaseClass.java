@@ -15,6 +15,7 @@ import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 
 import com.emp.ems.generic.fileutility.ExcelUtility;
@@ -45,7 +46,7 @@ public class BaseClass {
 			
 	}
 	
-	@Parameters("BROWSER")
+	/*@Parameters("BROWSER")
 	@BeforeClass(groups= {"high","medium","low"})                                          //launch browser
 	public void configBC(String browser) throws IOException {
 		String BROWSER = browser;
@@ -92,7 +93,82 @@ public class BaseClass {
 		}
 		UtilityClassObject.setDriver(driver);
 		sdriver=driver;
+	}*/
+	/*@BeforeClass(groups= {"high","medium","low"})                                          //launch browser
+	public void configBC() throws IOException {
+		String BROWSER = fLib.getDataFromPropertiesFile("browser");
+		if(BROWSER.equals("chrome")){
+			ChromeOptions options = new ChromeOptions();
+
+			// create a fresh profile every time
+			//options.addArguments("--incognito");
+			options.addArguments("--disable-notifications");
+			options.addArguments("--disable-infobars");
+			options.addArguments("--disable-save-password-bubble");
+
+			// disable password services
+			Map<String, Object> prefs = new HashMap<>();
+			prefs.put("credentials_enable_service", false);
+			prefs.put("profile.password_manager_enabled", false);
+			prefs.put("profile.password_manager_leak_detection", false);
+
+			options.setExperimentalOption("prefs", prefs);
+
+			driver = new ChromeDriver(options);
+		}else if(BROWSER.equals("firefox")) {
+			driver=new FirefoxDriver();
+		}else if(BROWSER.equals("edge")) {
+			driver=new EdgeDriver();
+		}else {
+			ChromeOptions options = new ChromeOptions();
+
+			// create a fresh profile every time
+			//options.addArguments("--incognito");
+			options.addArguments("--disable-notifications");
+			options.addArguments("--disable-infobars");
+			options.addArguments("--disable-save-password-bubble");
+
+			// disable password services
+			Map<String, Object> prefs = new HashMap<>();
+			prefs.put("credentials_enable_service", false);
+			prefs.put("profile.password_manager_enabled", false);
+			prefs.put("profile.password_manager_leak_detection", false);
+
+			options.setExperimentalOption("prefs", prefs);
+
+			driver = new ChromeDriver(options);
+		}
+		UtilityClassObject.setDriver(driver);
+		sdriver=driver;
+	}*/
+	@Parameters("BROWSER")
+	@BeforeClass(groups = {"high","medium","low"})
+	public void configBC(@Optional("") String browser) throws IOException {
+
+	    String BROWSER;
+	    if (browser != null && !browser.trim().isEmpty()) {
+	        // If passed from XML
+	        BROWSER = browser;
+	    } else {
+	        // If not passed, read from properties file
+	        BROWSER = fLib.getDataFromPropertiesFile("browser");
+	    }
+	    if (BROWSER.equalsIgnoreCase("chrome")) {
+	        ChromeOptions options = new ChromeOptions();
+	        options.addArguments("--disable-notifications");
+	        driver = new ChromeDriver(options);
+	    } else if (BROWSER.equalsIgnoreCase("firefox")) {
+	        driver = new FirefoxDriver();
+	    } else if (BROWSER.equalsIgnoreCase("edge")) {
+	        driver = new EdgeDriver();
+	    } else {
+	        driver = new ChromeDriver();
+	    }
+
+	    UtilityClassObject.setDriver(driver);
+	    sdriver = driver;
 	}
+
 	
 	@BeforeMethod(groups= {"high","medium","low"})
 	public void configBM() throws Throwable {

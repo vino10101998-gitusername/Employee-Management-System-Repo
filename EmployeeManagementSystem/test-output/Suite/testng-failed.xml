@@ -1,22 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <listeners>
-    <listener class-name="com.emp.ems.listenerutility.ListenerImplementationClass"/>
-  </listeners>
-  <test thread-count="2" parallel="tests" name="Test-1(failed)">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="com.emp.ems.system.AdminAndEmployeeProject">
+      <class name="com.emp.ems.integration.UpdateProfile">
         <methods>
           <include name="configBM"/>
           <include name="configAM"/>
-          <include name="configAC"/>
+          <include name="updateContact"/>
+          <include name="updateAddress"/>
           <include name="configAS"/>
-          <include name="configBC"/>
+          <include name="configAC"/>
           <include name="configBS"/>
-          <include name="createProjectInAdminAndVerifyInEmployee"/>
+          <include name="configBC"/>
         </methods>
-      </class> <!-- com.emp.ems.system.AdminAndEmployeeProject -->
+      </class> <!-- com.emp.ems.integration.UpdateProfile -->
       <class name="com.emp.ems.integration.ApplyLeave">
         <methods>
           <include name="configBM"/>
@@ -30,18 +28,18 @@
           <include name="configBC"/>
         </methods>
       </class> <!-- com.emp.ems.integration.ApplyLeave -->
-      <class name="com.emp.ems.integration.UpdateProfile">
+      <class name="com.emp.ems.system.Project">
         <methods>
+          <include name="checkDueDateAndSubmit"/>
           <include name="configBM"/>
+          <include name="submitDueProject"/>
           <include name="configAM"/>
-          <include name="updateContact"/>
-          <include name="updateAddress"/>
-          <include name="configAC"/>
           <include name="configAS"/>
+          <include name="configAC"/>
           <include name="configBS"/>
           <include name="configBC"/>
         </methods>
-      </class> <!-- com.emp.ems.integration.UpdateProfile -->
+      </class> <!-- com.emp.ems.system.Project -->
     </classes>
-  </test> <!-- Test-1(failed) -->
+  </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
